@@ -9,6 +9,10 @@ public class TestBase {
 	//changes for git
 	//ch
 	
+	public TestBase() {
+		handleproxy();
+	}
+	
 	public void handleproxy() {
 		String proxyip="";
 		String proxyport="";
