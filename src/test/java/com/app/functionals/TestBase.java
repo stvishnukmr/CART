@@ -6,6 +6,8 @@ public class TestBase {
 	
 	public RequestSpecBuilder requestspecbuilder = new RequestSpecBuilder();
 	
+	//changes for git
+	
 	public void handleproxy() {
 		String proxyip="";
 		String proxyport="";
